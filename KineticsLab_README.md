@@ -86,7 +86,7 @@ This section explains the equations used by the program and how they connect to 
 A reaction is represented by its reactant and product species, their stoichiometric coefficients, and the kinetic parameters. For example:
 
 \[
-2A+B\rightleftharpoons C
+2A+B-> C
 \]
 
 The stoichiometric coefficients are 2 for A, 1 for B, and 1 for C. A `Reaction` object stores these values in dictionaries:

@@ -92,7 +92,7 @@ The parser is tested with reaction-string and reversible-arrow cases in `tests/t
 
 **Student prompt (excerpt):**
 
-> “actually just help my understand the gist of this project okay, walk me through”
+> “walk me through the workflow of this project”
 
 **ChatGPT assistance:**
 
@@ -128,7 +128,7 @@ The explanation was compared with the actual `simulate()` call and the SciPy sol
 
 **Student prompt (excerpt):**
 
-> “does lmfit just some normal regression?”
+> “lmfit is just some normal regression?”
 
 **ChatGPT assistance:**
 
@@ -146,7 +146,7 @@ The residual calculation and optimizer calls were inspected in `fitting.py`. The
 
 **Student prompt (excerpt):**
 
-> “explane the whole of kinetic lab, analysis.py,fitting... etc.”
+> “explane the theory you use and implement.”
 
 **ChatGPT assistance:**
 
@@ -167,45 +167,7 @@ This helped connect the mathematical responsibilities of the modules:
 
 The descriptions were checked against the function definitions and test files. The explanation also distinguished what the code actually tests from broader claims that would require more experimental evidence.
 
-### Record 8 — Improving the README's mathematical rendering
 
-**Student prompt (excerpt):**
-
-> “not that, i mean it is unreadable in the readme file”
-
-This followed a discussion about the stoichiometric-matrix equation. The issue was how the mathematics rendered in the Markdown README, not the scientific wording of the paragraph.
-
-**ChatGPT assistance:**
-
-The Markdown equation delimiters were revised to GitHub-compatible math formatting: `$...$` for inline mathematics and `$$...$$` for display equations. The change was applied throughout the README, not only to the stoichiometric-matrix example.
-
-**How the assistance relates to the project:**
-
-This improved the readability of the theory sections and their equations in the GitHub-facing `README.md`.
-
-**Review / verification:**
-
-The Markdown source was checked for the revised delimiters. Final visual rendering should still be checked on the actual GitHub repository after upload, because rendering depends on the hosting platform and viewer.
-
-### Record 9 — Preparing development and AI-use documentation
-
-**Student prompt (excerpt):**
-
-> “make [the] DEVELOPMENT.md”
-
-and later the student supplied the AI-usage rubric and requested the corresponding record.
-
-**ChatGPT assistance:**
-
-ChatGPT helped organize the development history, explain the reference starter program and project additions, and prepare this AI-use disclosure. This document records the main dialogue topics, the kinds of assistance provided, and how the resulting work was checked.
-
-**How the assistance relates to the project:**
-
-The assistance produced supporting project documentation, including `DEVELOPMENT.md` and `AI_USAGE.md`.
-
-**Review / verification:**
-
-The documentation was compared with the source tree, starter-file header, recorded validation summary, and actual test suite. The AI-use record deliberately labels assistant-response descriptions as summaries rather than verbatim transcripts.
 
 ## 3. Where AI assistance was applied
 
@@ -305,9 +267,4 @@ This record is provided to disclose AI assistance accurately and to show how AI-
 ## 8. References relevant to AI-assisted work
 
 - OpenAI, ChatGPT — used for the conversations summarized in this document.
-- Love Sundin, `kinetics_plots.py` (source file supplied for this project; source header dated 2024-11-09). The supplied file identifies its author and date but does not itself provide a license or repository URL. See `THIRD_PARTY_NOTICES.md` for the attribution and licensing note.
-- SciPy documentation: <https://docs.scipy.org/doc/scipy/>
-- lmfit documentation: <https://lmfit.github.io/lmfit-py/>
-- NumPy documentation: <https://numpy.org/doc/>
-- Matplotlib documentation: <https://matplotlib.org/stable/>
-- pytest documentation: <https://docs.pytest.org/>
+

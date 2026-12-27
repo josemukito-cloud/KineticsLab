@@ -825,9 +825,8 @@ $$
 
 Demonstrates reaction definition, simulation, concentration plotting, reaction-flux plotting, analytical first-order validation, and conservation checking.
 
-![First-order concentration profiles](results/01_first_order.png)
+<img width="1530" height="936" alt="01_first_order" src="https://github.com/user-attachments/assets/7a0a226f-f8a3-4af9-b717-be84eea5da41" />
 
-[Concentration CSV](results/01_first_order.csv) · [Forward-flux plot](results/01_first_order_flux.png)
 
 ### Example 2 — Reversible reaction
 
@@ -837,33 +836,29 @@ $$
 
 Demonstrates forward and reverse rates, approach to the analytical equilibrium composition, steady-state diagnostics, and local stability analysis.
 
-![Reversible reaction concentration profiles](results/02_reversible.png)
+<img width="1530" height="936" alt="02_reversible" src="https://github.com/user-attachments/assets/8192ce56-6e9f-4680-959d-42321cb02b93" />
 
-[Concentration CSV](results/02_reversible.csv)
 
 ### Example 3 — Lotka–Volterra population model
 
 The classical predator-prey equations are represented using mathematical reaction channels. Here, X is the prey population and Y is the predator population. This is a population-dynamics example, not a literal atom-balanced chemical mechanism.
 
-![Lotka-Volterra time profiles](results/03_lotka_volterra_time.png)
+<img width="1530" height="936" alt="03_lotka_volterra_time" src="https://github.com/user-attachments/assets/7f2d1923-c51e-4d67-804a-2b4585e073ba" />
 
-[Phase portrait](results/03_lotka_volterra_phase.png) · [CSV data](results/03_lotka_volterra.csv)
 
 ### Example 4 — Dimensionless Oregonator
 
 The three-variable Oregonator is a reduced dimensionless model associated with the Belousov–Zhabotinsky oscillating reaction. The reaction channels are mathematical terms chosen to reproduce the reduced ODEs; they should not be interpreted as a complete molecular mechanism.
 
-![Oregonator time profiles](results/04_oregonator_time.png)
+<img width="1620" height="1440" alt="04_oregonator_time" src="https://github.com/user-attachments/assets/d385628f-9884-4877-9fbb-d091c7c7c3b1" />
 
-[Phase portrait](results/04_oregonator_phase.png) · [CSV data](results/04_oregonator.csv)
 
 ### Example 5 — Rate-constant recovery
 
 This example generates synthetic first-order decay data with a known rate constant, adds seeded random noise, and estimates the rate constant from the noisy observations. It demonstrates the fitting workflow; the data are synthetic rather than measurements from a laboratory experiment.
 
-![Parameter fitting result](results/05_parameter_fit.png)
+<img width="1530" height="936" alt="05_parameter_fit" src="https://github.com/user-attachments/assets/6fb43cfd-f380-433b-92d3-c692f3ad804e" />
 
-[Fit data CSV](results/05_parameter_fit.csv) · [Fit summary](results/05_parameter_fit.txt)
 
 ---
 
@@ -918,14 +913,7 @@ The supplied starter file `kinetics_plots.py` identifies Love Sundin as its auth
 - Matplotlib documentation: <https://matplotlib.org/stable/>
 - pytest documentation: <https://docs.pytest.org/>
 
-### Project documentation
 
-- `docs/MATHEMATICS_AND_PYTHON_GUIDE.md` — expanded explanations of the equations, numerical methods, Python implementation, libraries, and limitations.
-- `docs/KineticsLab_Final_Project_Report.pdf` — final project report.
-- `docs/KineticsLab_Final_Project_Report.docx` — editable report.
-- `DEVELOPMENT.md` — development stages, implementation challenges, design decisions, and verification record.
-- `AI_USAGE.md` — disclosure of AI-assisted learning and development support.
-- `THIRD_PARTY_NOTICES.md` — third-party attribution and license notes.
 
 ---
 

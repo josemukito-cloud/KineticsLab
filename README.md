@@ -330,16 +330,10 @@ kineticslab_project/
 │   └── 05_parameter_fit.py
 ├── tests/                # Automated tests for core, analysis, fitting, and legacy API
 ├── results/              # Generated PNG plots, CSV data, fit summary, validation record
-├── docs/
-│   ├── MATHEMATICS_AND_PYTHON_GUIDE.md
-│   ├── KineticsLab_Final_Project_Report.pdf
-│   └── KineticsLab_Final_Project_Report.docx
 ├── kinetics_plots.py     # Compatibility wrapper for the supplied starter API
 ├── requirements.txt      # Python dependencies used by this project
 ├── pyproject.toml        # Package metadata and installation configuration
-├── DEVELOPMENT.md        # Development history and implementation decisions
-├── AI_USAGE.md           # Record of AI-assisted development and learning
-└── THIRD_PARTY_NOTICES.md
+
 ```
 
 ### Main module responsibilities

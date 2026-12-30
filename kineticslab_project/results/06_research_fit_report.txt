@@ -1,0 +1,22 @@
+KineticsLab experimental-data fitting report
+=============================================
+Input CSV: researcher_example_data.csv
+Proposed mechanism: A --k1--> B --k2--> C
+Optimizer backend: lmfit
+Fit successful: True
+Optimizer message: `ftol` termination condition is satisfied.
+
+k1 (r0.k_forward): 0.4202482887 s^-1
+k2 (r1.k_forward): 0.1700106752 s^-1
+SE(k1): 0.0008691308319452342
+SE(k2): 0.0004041484601020872
+Pooled R-squared: 0.9998336328
+RMSE: 0.003520339295 M
+Weighted chi-square: 40.27656344
+Reduced chi-square: 0.8055312687
+AIC: -9.284646505
+BIC: -5.382159067
+Scalar observations: 52
+Fitted parameters: 2
+
+IMPORTANT: The bundled CSV is synthetic teaching data, not real laboratory data.

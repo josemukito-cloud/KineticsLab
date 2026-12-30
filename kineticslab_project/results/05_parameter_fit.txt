@@ -1,0 +1,6 @@
+True k: 0.42
+Estimated k: 0.42155929300283396
+Standard error: 0.0015900303493384179
+Backend: scipy.optimize.least_squares
+R-squared: 0.9992868145375992
+RMSE: 0.006963754682465512
